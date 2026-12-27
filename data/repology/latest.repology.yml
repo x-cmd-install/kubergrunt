@@ -1,3 +1,10 @@
+- repo: homebrew
+  srcname: kubergrunt
+  visiblename: kubergrunt
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Collection of commands to fill in the gaps between Terraform, Helm, and Kubectl
 - repo: aur
   srcname: kubergrunt
   binname: kubergrunt
@@ -35,13 +42,6 @@
   version: 0.19.1
   origversion: null
   status: newest
-  summary: Collection of commands to fill in the gaps between Terraform, Helm, and Kubectl
-- repo: homebrew
-  srcname: kubergrunt
-  visiblename: kubergrunt
-  version: HEAD
-  origversion: null
-  status: rolling
   summary: Collection of commands to fill in the gaps between Terraform, Helm, and Kubectl
 - repo: macports
   srcname: sysutils/kubergrunt
@@ -112,6 +112,17 @@
     - sibi@psibi.in
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: kubergrunt
+  visiblename: kubergrunt
+  version: 0.19.1
+  origversion: null
+  status: newest
+  summary: Collection of commands to fill in the gaps between Terraform, Helm, and Kubectl
+  maintainers:
+    - sibi@psibi.in
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: kubergrunt
   visiblename: kubergrunt
@@ -123,3 +134,27 @@
     - sibi@psibi.in
   licenses:
     - Apache-2.0
+- repo: vaur
+  srcname: kubergrunt
+  binname: kubergrunt
+  visiblename: kubergrunt
+  version: 0.19.1
+  origversion: 0.19.1-1
+  status: newest
+  summary: Kubergrunt is a standalone go binary with a collection of commands to fill in the gaps between Terraform, Helm, and Kubectl
+  maintainers:
+    - seniordevops@aur
+  licenses:
+    - Apache-2
+- repo: vaur
+  srcname: kubergrunt-bin
+  binname: kubergrunt-bin
+  visiblename: kubergrunt-bin
+  version: 0.7.9
+  origversion: 0.7.9-1
+  status: outdated
+  summary: A standalone go binary with a collection of commands that attempts to fill in the gaps between Terraform, Helm, and Kubectl for managing a Kubernetes Cluster.
+  maintainers:
+    - starfry@aur
+  licenses:
+    - Apache
